@@ -20,10 +20,10 @@
         <java.version>21</java.version>
         <spring-cloud.version>2023.0.3</spring-cloud.version>
     </properties>
-
     <modules>
         <module>common-lib</module>
-        <!-- services get added here phase by phase -->
+        <module>discovery-server</module>
+        <module>api-gateway</module>
     </modules>
 
     <dependencyManagement>
