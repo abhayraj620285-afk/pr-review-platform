@@ -1,0 +1,26 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: webhook-service
+  datasource:
+    url: jdbc:postgresql://localhost:5433/webhook_db   # 5433 if you remapped the port in Phase 0
+    username: prbot
+    password: prbot
+  jpa:
+    hibernate:
+      ddl-auto: update          # fine for now; migrations (Flyway) can come later
+  rabbitmq:
+    host: localhost
+    port: 5673                 # 5673 if you remapped it
+    username: guest
+    password: guest
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+
+webhook:
+  secret: ${GITHUB_WEBHOOK_SECRET:f6bf1341bd59f33c3cca34c2dcc9a07400163eb8}

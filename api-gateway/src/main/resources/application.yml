@@ -7,10 +7,10 @@ spring:
   cloud:
     gateway:
       routes:
-#        - id: hello-service
-#          uri: lb://hello-service      # lb:// = look up in Eureka and load-balance
-#          predicates:
-#            - Path=/hello/**
+        - id: webhook-service
+          uri: lb://webhook-service      # lb:// = look up in Eureka and load-balance
+          predicates:
+            - Path=/webhooks/**
 
         # Added in later phases:
         # - id: webhook-service
@@ -32,3 +32,4 @@ management:
     web:
       exposure:
         include: health,info,gateway
+

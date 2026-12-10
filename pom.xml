@@ -24,6 +24,7 @@
         <module>common-lib</module>
         <module>discovery-server</module>
         <module>api-gateway</module>
+        <module>webhook-service</module>
     </modules>
 
     <dependencyManagement>
